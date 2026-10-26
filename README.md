@@ -20,11 +20,11 @@ I'm a student builder working at the intersection of **Data Science, Machine Lea
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **Languages & Frameworks** | Python, PyTorch, MicroPython |
+| **Languages & Frameworks** | Python, C++, MicroPython |
 | **Audio Processing & ML** | Signal Processing, Music Stem Separation, Real-Time Audio Streams |
-| **Developer Tools & Environments** | PyCharm, Termius (SSH), TUI Frameworks (Textual) |
+| **Developer Tools & Environments** | PyCharm, TUI Frameworks (Textual), SSH |
 | **Embedded & Hardware** | Raspberry Pi, ESP32, PCF8575 |
-| **Photo & Video Production** | Canon EOS R6 Mark II, DaVinci Resolve Studio, Adobe Lightroom, Photoshop |
+| **Photo & Video Production** | Canon EOS R6 Mark II, DaVinci Resolve Studio, Adobe Lightroom, Adobe Photoshop |
 | **Live Audio & Video** | Ableton Live, Digital Mixing Consoles, Musician |
 
 ---
