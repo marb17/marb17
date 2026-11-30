@@ -14,6 +14,10 @@ I'm a student builder working at the intersection of **Data Science, Machine Lea
   *Real-time chord detection & analysis engine*  
   A signal-processing pipeline designed to extract musical chords from live or recorded audio streams.
 
+- **[guitar-pedals](https:github.com/marb17-guitar-pedals)**
+  **Real-time Analog Effect Pedals**
+  A series of guitar pedals commonly used by musicians, designed for versatility and sonic performance. 
+
 ---
 
 ### 🧰 Tech, Hardware & Tools
